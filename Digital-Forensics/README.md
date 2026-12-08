@@ -1,6 +1,6 @@
 # Digital Forensics
 
-Writeup các bài CTF mảng **Digital Forensics**: phân tích file, metadata, steganography và network forensics.
+Writeup các bài CTF mảng **Digital Forensics**: phân tích file, metadata, steganography, audio, Windows Registry và network forensics.
 
 ## Danh sách bài
 
@@ -17,6 +17,14 @@ Writeup các bài CTF mảng **Digital Forensics**: phân tích file, metadata, 
 | [Bắt gói tin](CTFd/bat-goi-tin/) | HTTP plaintext trong pcap | Wireshark |
 | [Shadow of the Intruder](CTFd/shadow-of-the-intruder/) | Network forensics, flag chia 3 mảnh | Wireshark |
 
+### [ImaginaryCTF 2025](https://github.com/ImaginaryCTF/ImaginaryCTF-2025-Challenges)
+
+| Challenge | Chủ đề | Công cụ |
+|---|---|---|
+| [dinosaur](ImaginaryCTF-2025/dinosaur/) | Text mosaic, Spectral Clustering & khôi phục QR | Python (`numpy`), `zbarimg` |
+| [nightcore](ImaginaryCTF-2025/nightcore/) | Audio forensics, phân tích tần số điện lưới (ENF) | `ffmpeg`, Python (`numpy`, `scipy`, `pandas`) |
+| [obfuscated-1](ImaginaryCTF-2025/obfuscated-1/) | Windows Registry (`NTUSER.DAT`), giải mã mật khẩu TightVNC | `strings`, `hivexsh`, `openssl` |
+
 ## Checklist khi gặp file lạ
 
 ```text
@@ -27,4 +35,6 @@ file → exiftool → strings | grep → xxd → binwalk → zsteg / steghide
 - **Metadata:** EXIF, chunk `tEXt` của PNG, comment của ZIP.
 - **Dữ liệu nối thêm:** dữ liệu sau `IEND` (PNG) hoặc `FF D9` (JPEG).
 - **Pixel:** LSB steganography.
+- **Audio:** soi spectrogram toàn dải và dải tần thấp (50/60 Hz ENF).
+- **Windows Registry:** tìm chuỗi UTF-16LE bằng `strings -el`, đọc khóa bằng `hivexsh`.
 - **pcap:** Export Objects, Follow Stream, filter theo prefix của flag.

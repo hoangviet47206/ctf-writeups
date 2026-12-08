@@ -4,8 +4,8 @@
 
 **Writeup và ghi chú các bài CTF mình đã giải, tập trung vào Blue Team / DFIR và Web Security.**
 
-![Writeups](https://img.shields.io/badge/writeups-8-blue?style=flat-square)
-![Forensics](https://img.shields.io/badge/Digital%20Forensics-8-2ea44f?style=flat-square)
+![Writeups](https://img.shields.io/badge/writeups-11-blue?style=flat-square)
+![Forensics](https://img.shields.io/badge/Digital%20Forensics-11-2ea44f?style=flat-square)
 ![Web](https://img.shields.io/badge/Web%20Exploitation-0-orange?style=flat-square)
 ![Malware](https://img.shields.io/badge/Malware%20Analysis-0-red?style=flat-square)
 ![Language](https://img.shields.io/badge/lang-Ti%E1%BA%BFng%20Vi%E1%BB%87t-yellow?style=flat-square)
@@ -36,15 +36,17 @@ Mỗi bài là một thư mục riêng:
 
 ```text
 <ten-bai>/
-├── README.md     # Writeup
-└── images/       # Ảnh minh hoạ, đặt tên theo thứ tự bước: 01-..., 02-...
+├── README.md     # Writeup tổng hợp
+├── images/       # Ảnh chụp màn hình minh hoạ các bước: 01-..., 02-...
+├── dist/         # (tuỳ giải) File đề / thử thách
+└── challenge/    # (tuỳ giải) Script giải và các file/ảnh sinh ra
 ```
 
 ## 🗂️ Danh mục
 
 | Mảng | Mô tả | Số bài |
 |---|---|:---:|
-| 🔍 [Digital Forensics](Digital-Forensics/) | Magic bytes, metadata, steganography, phân tích pcap | 8 |
+| 🔍 [Digital Forensics](Digital-Forensics/) | Magic bytes, metadata, steganography, audio, Windows Registry, phân tích pcap | 11 |
 | 🌐 [Web Exploitation](Web-Exploitation/) | SQLi, XSS, SSTI, LFI, SSRF, IDOR, JWT... | 0 |
 | 🦠 [Malware Analysis](Malware-Analysis/) | Phân tích tĩnh và phân tích động mã độc | 0 |
 
@@ -70,6 +72,19 @@ Mỗi bài là một thư mục riêng:
 
 </details>
 
+<details open>
+<summary><b>ImaginaryCTF 2025</b>: 3 bài</summary>
+
+<br>
+
+| # | Challenge | Chủ đề | Công cụ |
+|:---:|---|---|---|
+| 1 | [dinosaur](Digital-Forensics/ImaginaryCTF-2025/dinosaur/) | Text mosaic, Spectral Clustering & khôi phục QR | Python (`numpy`), `zbarimg` |
+| 2 | [nightcore](Digital-Forensics/ImaginaryCTF-2025/nightcore/) | Audio forensics, phân tích tần số điện lưới (ENF) | `ffmpeg`, Python (`numpy`, `scipy`, `pandas`) |
+| 3 | [obfuscated-1](Digital-Forensics/ImaginaryCTF-2025/obfuscated-1/) | Windows Registry (`NTUSER.DAT`), giải mã mật khẩu TightVNC | `strings`, `hivexsh`, `openssl` |
+
+</details>
+
 ### 🌐 Web Exploitation
 
 *Đang cập nhật...*
@@ -82,7 +97,7 @@ Mỗi bài là một thư mục riêng:
 
 | Mảng | Công cụ |
 |---|---|
-| **Forensics** | `file`, `strings`, `xxd`, `exiftool`, `binwalk`, `foremost`, `zsteg`, `steghide` |
+| **Forensics** | `file`, `strings`, `xxd`, `exiftool`, `binwalk`, `foremost`, `zsteg`, `steghide`, `zbarimg`, `hivexsh`, `ffmpeg`, `openssl`, Python |
 | **Network** | Wireshark, `tshark`, `tcpdump` |
 | **Web** | Burp Suite, `curl`, `ffuf`, `gobuster`, `sqlmap`, DevTools |
 | **Malware / RE** | Ghidra, `gdb`, `ltrace`, `strace` |
@@ -100,7 +115,7 @@ Mỗi writeup theo cùng một khung (xem [TEMPLATE.md](TEMPLATE.md)):
 
 ## ⚠️ Lưu ý
 
-- File đề **không được đính kèm** trong repo. Mỗi writeup đều có link tới challenge gốc.
+- Với các giải lưu trữ đầy đủ (như **ImaginaryCTF 2025**), file đề được đặt trong `dist/`, còn script giải và kết quả sinh ra nằm trong `challenge/`. Các bài không đính kèm file đề đều có link tới challenge gốc.
 - Writeup chứa **lời giải và flag**. Hãy tự thử sức trước khi đọc nhé.
 - Nội dung chỉ phục vụ **mục đích học tập** trong môi trường CTF hợp pháp. Không áp dụng các kỹ thuật này lên hệ thống mà bạn không có quyền.
 
