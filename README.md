@@ -23,6 +23,7 @@ Repo này lưu lại quá trình mình học và luyện tập an toàn thông t
 ```text
 ctf-writeups/
 ├── Digital-Forensics/        # Phân tích file, metadata, stego, network forensics
+│   ├── CHEATSHEET.md         # Bảng tra cứu: Nhận diện -> Hướng đi & công cụ
 │   └── <nền-tảng>/<ten-bai>/
 ├── Web-Exploitation/         # Lỗ hổng ứng dụng web
 │   └── <nền-tảng>/<ten-bai>/
@@ -53,6 +54,8 @@ Mỗi bài là một thư mục riêng:
 ## 🏁 Writeups
 
 ### 🔍 Digital Forensics
+
+> 📌 Cheatsheet tra cứu nhanh: [Nhận diện -> Hướng đi (Digital Forensics)](Digital-Forensics/CHEATSHEET.md)
 
 <details open>
 <summary><b>LearningVN CTF</b>: 8 bài</summary>

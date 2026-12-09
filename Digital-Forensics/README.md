@@ -2,6 +2,8 @@
 
 Writeup các bài CTF mảng **Digital Forensics**: phân tích file, metadata, steganography, audio, Windows Registry và network forensics.
 
+> 📌 **Tra cứu nhanh khi làm bài:** [Digital Forensics Cheatsheet (Nhận diện -> Hướng đi)](CHEATSHEET.md)
+
 ## Danh sách bài
 
 ### [LearningVN CTF](https://ctf.learningvn.com/challenges)
