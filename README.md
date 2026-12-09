@@ -4,9 +4,9 @@
 
 **Writeup và ghi chú các bài CTF mình đã giải, tập trung vào Blue Team / DFIR và Web Security.**
 
-![Writeups](https://img.shields.io/badge/writeups-11-blue?style=flat-square)
+![Writeups](https://img.shields.io/badge/writeups-13-blue?style=flat-square)
 ![Forensics](https://img.shields.io/badge/Digital%20Forensics-11-2ea44f?style=flat-square)
-![Web](https://img.shields.io/badge/Web%20Exploitation-0-orange?style=flat-square)
+![Web](https://img.shields.io/badge/Web%20Exploitation-2-orange?style=flat-square)
 ![Malware](https://img.shields.io/badge/Malware%20Analysis-0-red?style=flat-square)
 ![Language](https://img.shields.io/badge/lang-Ti%E1%BA%BFng%20Vi%E1%BB%87t-yellow?style=flat-square)
 
@@ -48,7 +48,7 @@ Mỗi bài là một thư mục riêng:
 | Mảng | Mô tả | Số bài |
 |---|---|:---:|
 | 🔍 [Digital Forensics](Digital-Forensics/) | Magic bytes, metadata, steganography, audio, Windows Registry, phân tích pcap | 11 |
-| 🌐 [Web Exploitation](Web-Exploitation/) | SQLi, XSS, SSTI, LFI, SSRF, IDOR, JWT... | 0 |
+| 🌐 [Web Exploitation](Web-Exploitation/) | SQLi, XSS, SSTI, LFI, SSRF, IDOR, JWT... | 2 |
 | 🦠 [Malware Analysis](Malware-Analysis/) | Phân tích tĩnh và phân tích động mã độc | 0 |
 
 ## 🏁 Writeups
@@ -90,7 +90,17 @@ Mỗi bài là một thư mục riêng:
 
 ### 🌐 Web Exploitation
 
-*Đang cập nhật...*
+<details open>
+<summary><b>ImaginaryCTF 2025</b>: 2 bài</summary>
+
+<br>
+
+| # | Challenge | Lỗ hổng | Công cụ |
+|:---:|---|---|---|
+| 1 | [codenames-1](Web-Exploitation/ImaginaryCTF-2025/codenames-1/) | Path Traversal / LFI qua `os.path.join()` | Firefox DevTools, Burp Suite, Python |
+| 2 | [codenames-2](Web-Exploitation/ImaginaryCTF-2025/codenames-2/) | LFI kết hợp Stored XSS (Dotless JS) qua Selenium Bot | Firefox DevTools, Burp Suite |
+
+</details>
 
 ### 🦠 Malware Analysis
 
@@ -102,7 +112,7 @@ Mỗi bài là một thư mục riêng:
 |---|---|
 | **Forensics** | `file`, `strings`, `xxd`, `exiftool`, `binwalk`, `foremost`, `zsteg`, `steghide`, `zbarimg`, `hivexsh`, `ffmpeg`, `openssl`, Python |
 | **Network** | Wireshark, `tshark`, `tcpdump` |
-| **Web** | Burp Suite, `curl`, `ffuf`, `gobuster`, `sqlmap`, DevTools |
+| **Web** | Burp Suite, `curl`, `ffuf`, `gobuster`, `sqlmap`, DevTools, Docker, Python |
 | **Malware / RE** | Ghidra, `gdb`, `ltrace`, `strace` |
 | **Môi trường** | Ubuntu (VirtualBox) |
 
