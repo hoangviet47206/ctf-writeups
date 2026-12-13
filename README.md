@@ -2,7 +2,7 @@
 
 # 🚩 CTF Writeups
 
-**Writeup và ghi chú các bài CTF mình đã giải, tập trung vào Blue Team / DFIR và Web Security.**
+**Writeup và ghi chú các bài CTF mình đã giải, sắp xếp theo từng giải đấu và các mảng đã làm.**
 
 ![Writeups](https://img.shields.io/badge/writeups-13-blue?style=flat-square)
 ![Forensics](https://img.shields.io/badge/Digital%20Forensics-11-2ea44f?style=flat-square)
@@ -16,20 +16,25 @@
 
 ## 📖 Giới thiệu
 
-Repo này lưu lại quá trình mình học và luyện tập an toàn thông tin qua các bài CTF. Mỗi writeup không chỉ có flag, mà trình bày đầy đủ **cách tư duy**, **các bước phân tích**, **công cụ sử dụng** và **bài học rút ra**, để người đọc (và chính mình sau này) có thể áp dụng lại cho các bài tương tự.
+Repo này lưu lại quá trình mình học và luyện tập an toàn thông tin qua các bài CTF (tập trung vào Blue Team / DFIR và Web Security). Các bài được gom theo **từng giải đấu / nền tảng**, mở mỗi giải ra sẽ thấy rõ các mảng (`Digital-Forensics`, `Web-Exploitation`, `Malware-Analysis`...) mà mình đã giải trong giải đó.
 
 ## 📂 Cấu trúc repo
 
 ```text
 ctf-writeups/
-├── Digital-Forensics/        # Phân tích file, metadata, stego, network forensics
-│   ├── CHEATSHEET.md         # Bảng tra cứu: Nhận diện -> Hướng đi & công cụ
-│   └── <nền-tảng>/<ten-bai>/
-├── Web-Exploitation/         # Lỗ hổng ứng dụng web
-│   └── <nền-tảng>/<ten-bai>/
-├── Malware-Analysis/         # Phân tích mã độc
-│   └── <nền-tảng>/<ten-bai>/
-├── TEMPLATE.md               # Khung chuẩn cho một writeup
+├── ImaginaryCTF-2025/            # Theo từng giải đấu / nền tảng
+│   ├── README.md                 # Tổng hợp các mảng đã làm trong giải
+│   ├── Digital-Forensics/
+│   │   └── <ten-bai>/
+│   └── Web-Exploitation/
+│       └── <ten-bai>/
+├── LearningVN-CTF/
+│   ├── README.md
+│   └── Digital-Forensics/
+│       └── <ten-bai>/
+├── Cheatsheets/                  # Bảng tra cứu nhanh theo mảng
+│   └── digital-forensics.md
+├── TEMPLATE.md                   # Khung chuẩn cho một writeup
 └── README.md
 ```
 
@@ -43,68 +48,65 @@ Mỗi bài là một thư mục riêng:
 └── challenge/    # (tuỳ giải) Script giải và các file/ảnh sinh ra
 ```
 
-## 🗂️ Danh mục
+## 🗂️ Tổng quan theo giải
 
-| Mảng | Mô tả | Số bài |
+| Giải đấu / Nền tảng | Các mảng đã làm | Số bài |
 |---|---|:---:|
-| 🔍 [Digital Forensics](Digital-Forensics/) | Magic bytes, metadata, steganography, audio, Windows Registry, phân tích pcap | 11 |
-| 🌐 [Web Exploitation](Web-Exploitation/) | SQLi, XSS, SSTI, LFI, SSRF, IDOR, JWT... | 2 |
-| 🦠 [Malware Analysis](Malware-Analysis/) | Phân tích tĩnh và phân tích động mã độc | 0 |
+| 🏆 [ImaginaryCTF 2025](ImaginaryCTF-2025/) | Digital Forensics (3), Web Exploitation (2) | 5 |
+| 🎯 [LearningVN CTF](LearningVN-CTF/) | Digital Forensics (8) | 8 |
+
+## 📌 Cheatsheets
+
+- 🔍 [Digital Forensics Cheatsheet (Nhận diện -> Hướng đi)](Cheatsheets/digital-forensics.md)
 
 ## 🏁 Writeups
 
-### 🔍 Digital Forensics
-
-> 📌 Cheatsheet tra cứu nhanh: [Nhận diện -> Hướng đi (Digital Forensics)](Digital-Forensics/CHEATSHEET.md)
+### 🏆 [ImaginaryCTF 2025](ImaginaryCTF-2025/)
 
 <details open>
-<summary><b>LearningVN CTF</b>: 8 bài</summary>
+<summary><b>🔍 Digital Forensics</b>: 3 bài</summary>
 
 <br>
 
 | # | Challenge | Chủ đề | Công cụ |
 |:---:|---|---|---|
-| 1 | [Chuỗi Ẩn](Digital-Forensics/CTFd/chuoi-an/) | Chuỗi hardcode trong binary | `strings` |
-| 2 | [you can see me ??](Digital-Forensics/CTFd/you-can-see-me/) | Chuỗi hardcode trong ELF | `strings` |
-| 3 | [Ảnh biết nói](Digital-Forensics/CTFd/anh-biet-noi/) | Metadata PNG (chunk `tEXt`) | `strings`, `exiftool` |
-| 4 | [Đuôi thừa](Digital-Forensics/CTFd/duoi-thua/) | Dữ liệu nối sau `IEND` của PNG | `strings` |
-| 5 | [Lời nhắn cuối file](Digital-Forensics/CTFd/loi-nhan-cuoi-file/) | ZIP comment | `unzip` |
-| 6 | [whispers of the past](Digital-Forensics/CTFd/whispers-of-the-past/) | LSB steganography | `binwalk`, `zsteg` |
-| 7 | [Bắt gói tin](Digital-Forensics/CTFd/bat-goi-tin/) | HTTP plaintext trong pcap | Wireshark |
-| 8 | [Shadow of the Intruder](Digital-Forensics/CTFd/shadow-of-the-intruder/) | Network forensics, flag chia 3 mảnh | Wireshark |
+| 1 | [dinosaur](ImaginaryCTF-2025/Digital-Forensics/dinosaur/) | Text mosaic, Spectral Clustering & khôi phục QR | Python (`numpy`), `zbarimg` |
+| 2 | [nightcore](ImaginaryCTF-2025/Digital-Forensics/nightcore/) | Audio forensics, phân tích tần số điện lưới (ENF) | `ffmpeg`, Python (`numpy`, `scipy`, `pandas`) |
+| 3 | [obfuscated-1](ImaginaryCTF-2025/Digital-Forensics/obfuscated-1/) | Windows Registry (`NTUSER.DAT`), giải mã mật khẩu TightVNC | `strings`, `hivexsh`, `openssl` |
 
 </details>
 
 <details open>
-<summary><b>ImaginaryCTF 2025</b>: 3 bài</summary>
-
-<br>
-
-| # | Challenge | Chủ đề | Công cụ |
-|:---:|---|---|---|
-| 1 | [dinosaur](Digital-Forensics/ImaginaryCTF-2025/dinosaur/) | Text mosaic, Spectral Clustering & khôi phục QR | Python (`numpy`), `zbarimg` |
-| 2 | [nightcore](Digital-Forensics/ImaginaryCTF-2025/nightcore/) | Audio forensics, phân tích tần số điện lưới (ENF) | `ffmpeg`, Python (`numpy`, `scipy`, `pandas`) |
-| 3 | [obfuscated-1](Digital-Forensics/ImaginaryCTF-2025/obfuscated-1/) | Windows Registry (`NTUSER.DAT`), giải mã mật khẩu TightVNC | `strings`, `hivexsh`, `openssl` |
-
-</details>
-
-### 🌐 Web Exploitation
-
-<details open>
-<summary><b>ImaginaryCTF 2025</b>: 2 bài</summary>
+<summary><b>🌐 Web Exploitation</b>: 2 bài</summary>
 
 <br>
 
 | # | Challenge | Lỗ hổng | Công cụ |
 |:---:|---|---|---|
-| 1 | [codenames-1](Web-Exploitation/ImaginaryCTF-2025/codenames-1/) | Path Traversal / LFI qua `os.path.join()` | Firefox DevTools, Burp Suite, Python |
-| 2 | [codenames-2](Web-Exploitation/ImaginaryCTF-2025/codenames-2/) | LFI kết hợp Stored XSS (Dotless JS) qua Selenium Bot | Firefox DevTools, Burp Suite |
+| 1 | [codenames-1](ImaginaryCTF-2025/Web-Exploitation/codenames-1/) | Path Traversal / LFI qua `os.path.join()` | Firefox DevTools, Burp Suite, Python |
+| 2 | [codenames-2](ImaginaryCTF-2025/Web-Exploitation/codenames-2/) | LFI kết hợp Stored XSS (Dotless JS) qua Selenium Bot | Firefox DevTools, Burp Suite |
 
 </details>
 
-### 🦠 Malware Analysis
+### 🎯 [LearningVN CTF](LearningVN-CTF/)
 
-*Đang cập nhật...*
+<details open>
+<summary><b>🔍 Digital Forensics</b>: 8 bài</summary>
+
+<br>
+
+| # | Challenge | Chủ đề | Công cụ |
+|:---:|---|---|---|
+| 1 | [Chuỗi Ẩn](LearningVN-CTF/Digital-Forensics/chuoi-an/) | Chuỗi hardcode trong binary | `strings` |
+| 2 | [you can see me ??](LearningVN-CTF/Digital-Forensics/you-can-see-me/) | Chuỗi hardcode trong ELF | `strings` |
+| 3 | [Ảnh biết nói](LearningVN-CTF/Digital-Forensics/anh-biet-noi/) | Metadata PNG (chunk `tEXt`) | `strings`, `exiftool` |
+| 4 | [Đuôi thừa](LearningVN-CTF/Digital-Forensics/duoi-thua/) | Dữ liệu nối sau `IEND` của PNG | `strings` |
+| 5 | [Lời nhắn cuối file](LearningVN-CTF/Digital-Forensics/loi-nhan-cuoi-file/) | ZIP comment | `unzip` |
+| 6 | [whispers of the past](LearningVN-CTF/Digital-Forensics/whispers-of-the-past/) | LSB steganography | `binwalk`, `zsteg` |
+| 7 | [Bắt gói tin](LearningVN-CTF/Digital-Forensics/bat-goi-tin/) | HTTP plaintext trong pcap | Wireshark |
+| 8 | [Shadow of the Intruder](LearningVN-CTF/Digital-Forensics/shadow-of-the-intruder/) | Network forensics, flag chia 3 mảnh | Wireshark |
+
+</details>
 
 ## 🧰 Công cụ
 
