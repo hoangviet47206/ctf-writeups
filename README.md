@@ -4,9 +4,10 @@
 
 **Writeup và ghi chú các bài CTF mình đã giải, sắp xếp theo từng giải đấu và các mảng đã làm.**
 
-![Writeups](https://img.shields.io/badge/writeups-13-blue?style=flat-square)
+![Writeups](https://img.shields.io/badge/writeups-15-blue?style=flat-square)
 ![Forensics](https://img.shields.io/badge/Digital%20Forensics-11-2ea44f?style=flat-square)
 ![Web](https://img.shields.io/badge/Web%20Exploitation-2-orange?style=flat-square)
+![Misc](https://img.shields.io/badge/Misc%20%2F%20OSINT-2-purple?style=flat-square)
 ![Malware](https://img.shields.io/badge/Malware%20Analysis-0-red?style=flat-square)
 ![Language](https://img.shields.io/badge/lang-Ti%E1%BA%BFng%20Vi%E1%BB%87t-yellow?style=flat-square)
 
@@ -22,7 +23,11 @@ Repo này lưu lại quá trình mình học và luyện tập an toàn thông t
 
 ```text
 ctf-writeups/
-├── ImaginaryCTF-2025/            # Theo từng giải đấu / nền tảng
+├── LA-CTF-2026/                  # Theo từng giải đấu / nền tảng
+│   ├── README.md
+│   └── Misc/
+│       └── <ten-bai>/
+├── ImaginaryCTF-2025/
 │   ├── README.md                 # Tổng hợp các mảng đã làm trong giải
 │   ├── Digital-Forensics/
 │   │   └── <ten-bai>/
@@ -52,6 +57,7 @@ Mỗi bài là một thư mục riêng:
 
 | Giải đấu / Nền tảng | Các mảng đã làm | Số bài |
 |---|---|:---:|
+| 🏆 [LA CTF 2026](LA-CTF-2026/) | Misc / OSINT (2) | 2 |
 | 🏆 [ImaginaryCTF 2025](ImaginaryCTF-2025/) | Digital Forensics (3), Web Exploitation (2) | 5 |
 | 🎯 [LearningVN CTF](LearningVN-CTF/) | Digital Forensics (8) | 8 |
 
@@ -60,6 +66,20 @@ Mỗi bài là một thư mục riêng:
 - 🔍 [Digital Forensics Cheatsheet (Nhận diện -> Hướng đi)](Cheatsheets/digital-forensics.md)
 
 ## 🏁 Writeups
+
+### 🏆 [LA CTF 2026](LA-CTF-2026/)
+
+<details open>
+<summary><b>🧩 Misc / OSINT</b>: 2 bài</summary>
+
+<br>
+
+| # | Challenge | Chủ đề | Công cụ |
+|:---:|---|---|---|
+| 1 | [cat bomb!](LA-CTF-2026/Misc/cat-bomb/) | OSINT / Geolocation trên Google Street View | `exiftool`, Google Maps / Street View |
+| 2 | [grammar](LA-CTF-2026/Misc/grammar/) | Context-Free Grammar (EBNF) & khôi phục Parse Tree | Phân tích thủ công |
+
+</details>
 
 ### 🏆 [ImaginaryCTF 2025](ImaginaryCTF-2025/)
 
